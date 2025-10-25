@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional - Abisai Asael Castillo Arana</title>
+    <link rel="stylesheet" href="Main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>Portafolio Profesional</h1>
+        <h4>Abisai Asael Castillo Arana</h4>
+    </header>
+
+    <nav>
+        <a href="#bienvenida"><strong>Sobre Mí</strong></a>
+        <a href="#proyectos"><strong>Proyectos Tecnológicos</strong></a>
+        <a href="#competencias"><strong>Competencias Profesionales</strong></a>
+        <a href="#contacto"><strong>Contáctame</strong></a>
+    </nav>
+
+    <main>
+        <section id="bienvenida">
+            
+            <h2>Perfil Profesional</h2>
+            
+            <p>Soy <mark>Ingeniero en Desarrollo de Software Multiplataforma</mark>, egresado de la <strong>Universidad Tecnológica de Cancún (UT Cancún)</strong>. A mis 25 años, he consolidado una base técnica sólida enfocada en la creación de soluciones digitales eficientes y escalables.</p>
+            <p>Mi enfoque profesional se centra en la aplicación de metodologías ágiles para optimizar los ciclos de desarrollo, transformando ideas complejas en código funcional y robusto. Priorizo la calidad integral del software y una experiencia de usuario (UX) intuitiva en cada proyecto que emprendo.</p>
+
+            <img alt="Foto de perfil de Abisai Castillo" src="imagenes/foto-perfil.jpg" class="perfil-img">
+            
+            <div class="info-universidad">
+                <img src="imagenes/UT.jpg" alt="Logo Universidad Tecnológica de Cancún">
+                <p>Egresado de la <strong>Universidad Tecnológica de Cancún (UT Cancún)</strong>.</p>
+            </div>
+            
+            <h3>Áreas de Interés para Posgrado</h3>
+            <ul>
+                <li>Maestría en Ingeniería de Software</li>
+                <li>Especialidad en Ciencia de Datos y Big Data</li>
+                <li>Especialidad en Ciberseguridad</li>
+                <li>Maestría en Inteligencia Artificial y Machine Learning</li>
+            </ul>
+
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos Tecnológicos</h2>
+
+            <p class="proyectos-intro">
+                A continuación, presento una selección de proyectos clave desarrollados durante mi formación universitaria. Estos trabajos demuestran la aplicación práctica de mis conocimientos en la construcción de soluciones para diversos problemas de negocio.
+            </p>
+            <div class="proyectos-contenedor">
+                <article class="proyecto">
+                    <h3>Sistema de Estadias</h3>
+                    <p>Desarrollo de un sistema web integral para la administración y seguimiento de programas de estadías profesionales...</p>
+                    <p><strong>Tecnologías:</strong> C#, .NET Core, SQL Server, React.</p>
+                    <div class="proyecto-enlaces">
+                        <a href="[URL_GITHUB]" target="_blank">Ver Código</a>
+                        <a href="[URL_DEMO]" target="_blank">Demo en Vivo</a>
+                    </div>
+                </article>
+                <article class="proyecto">
+                    <h3>Sistema de Veterinarias</h3>
+                    <p>Aplicación de escritorio diseñada para la gestión completa de clínicas veterinarias. El sistema centraliza el registro de pacientes...</p>
+                    <p><strong>Tecnologías:</strong> Java, Spring Boot, MySQL, JavaFX.</p>
+                    <div class="proyecto-enlaces">
+                        <a href="[URL_GITHUB]" target="_blank">Ver Código</a>
+                    </div>
+                </article>
+                <article class="proyecto">
+                    <h3>Sistema de Florerías</h3>
+                    <p>Implementación de una plataforma de comercio electrónico (E-commerce). El proyecto incluye un catálogo de productos dinámico...</p>
+                    <p><strong>Tecnologías:</strong> PHP, Laravel, JavaScript, Stripe API.</p>
+                    <div class="proyecto-enlaces">
+                        <a href="[URL_GITHUB]" target="_blank">Ver Código</a>
+                        <a href="[URL_DEMO]" target="_blank">Demo en Vivo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <section id="competencias">
+            <h2>Competencias Profesionales</h2>
+            
+            <h3>Tecnologías y Lenguajes</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>C#</li>
+            </ul>
+            
+            <h3 class="dominio-habilidades">Dominio de Habilidades</h3>
+            
+            <div class="habilidad-bar">
+                <span>HTML</span>
+                <progress min="0" max="100" value="60"></progress>
+            </div>
+            
+            <div class="habilidad-bar">
+                <span>CSS</span>
+                <progress min="0" max="100" value="45"></progress>
+            </div>
+            
+            <div class="habilidad-bar">
+                <span>JavaScript</span>
+                <progress min="0" max="100" value="40"></progress>
+            </div>
+
+            <div class="habilidad-bar">
+                <span>C#</span>
+                <progress min="0" max="100" value="75"></progress>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctame</h2>
+
+            <h3>Envíame un mensaje</h3>
+
+            <form id="contact-form">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="telefono">Número Telefónico:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="obligatorio">
+                </div>
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="(Opcional)"></textarea>
+                </div>
+                <div class="form-grupo">
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                </div>
+            </form>
+
+            <h3>O encuéntrame en:</h3>
+            
+            <div class="contacto-iconos">
+                <a href="https://mx.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://workspace.google.com/intl/es/gmail/" aria-label="Correo Electrónico">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            
+                <h4>Abierto a nuevas oportunidades y colaboraciones. Estoy interesado en discutir cómo mis habilidades pueden contribuir a sus proyectos.</h4>
+            
+        </section>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            
+          
+            const form = document.getElementById("contact-form");
+    
+           
+            const nombre = document.getElementById("nombre");
+            const telefono = document.getElementById("telefono");
+            const mensaje = document.getElementById("mensaje");
+    
+          
+            form.addEventListener("submit", function(event) {
+                
+                
+                event.preventDefault(); 
+
+                
+              
+                setTimeout(function() {
+                    
+                    nombre.value = "";
+                    telefono.value = "";
+                    mensaje.value = "";
+                }, 100);
+            });
+        });
+    </script>
+
+</body>
+</html>

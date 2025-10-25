@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Rubik:wght@400;700&display=swap');
+
+body {
+    font-family: "Rubik", sans-serif;
+    color: #333; 
+}
+
+/* ENCABEZADO Y NAVEGACIÓN */
+header {
+    background-color: #343a40; 
+    color: white; 
+    text-align: center;
+    padding: 25px 0;
+    border: none;
+    border-bottom: 5px solid #007bff; 
+}
+
+h1, h4 {
+    font-family: "Roboto", sans-serif;
+    margin: 5px 0;
+}
+
+nav {
+    background-color: #343a40; 
+    text-align: left;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    font-weight: bold;
+    border-right: 1px solid rgba(255, 255, 255, 0.5); 
+    margin: 0;
+}
+
+/*  SECCIÓN BIENVENIDA (IMAGEN Y TEXTO) */
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+#bienvenida {
+    overflow: auto; 
+    padding: 20px;
+    text-align: center; /* Centra todo el contenido 'inline' */
+}
+
+/* Arreglo para centrar la imagen de perfil */
+#bienvenida .perfil-img {
+    display: block; 
+    margin: 30px auto; 
+    width: 200px; 
+    height: auto;
+    
+    border: 3px solid black;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Aumenta el tamaño del texto y lo centra */
+#bienvenida p {
+    font-size: 1.15em;
+    line-height: 1.6;
+    text-align: left; 
+    max-width: 800px; 
+    margin-left: auto;   
+    margin-right: auto; 
+}
+
+/* 4. SECCIÓN DE PROYECTOS  */
+#proyectos { 
+    background-color: #f8f9fa; 
+    padding: 40px 20px;
+    text-align: center;
+    color: #333; 
+}
+
+.proyectos-contenedor {
+    display: flex; 
+    justify-content: space-between; 
+    gap: 20px; 
+    padding-top: 20px;
+}
+
+.proyecto {
+    flex-basis: 32%; 
+    background-color: white; 
+    border: 2px solid #007bff; 
+    border-radius: 8px; 
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    text-align: left;
+}
+
+.proyecto h3 {
+    color: #007bff; /* Acento azul */
+    border-bottom: 1px solid #ddd; /* MODIFICADO: Borde neutral */
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+/* SECCIÓN DE COMPETENCIAS (LISTA Y BARRAS) */
+#competencias {
+    padding: 30px 20px;
+    text-align: center; 
+}
+
+#competencias h3 {
+    margin-bottom: 15px;
+}
+
+#competencias ul {
+    list-style-type: disc; 
+    text-align: center;
+    padding-left: 0;
+    margin-bottom: 30px;
+}
+
+#competencias ul li {
+    display: inline-block; 
+    margin: 0 15px;
+    font-size: 1.1em;
+}
+
+h3.dominio-habilidades {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #007bff; 
+}
+
+/* Estilos de las barras de progreso */
+.habilidad-bar {
+    width: 60%; 
+    margin: 10px auto; 
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.habilidad-bar span {
+    font-weight: bold;
+    width: 120px; 
+    text-align: right;
+}
+
+.habilidad-bar progress {
+    flex-grow: 1; 
+    height: 20px;
+}
+
+/* Colores de las barras */
+.habilidad-bar progress::-moz-progress-bar {
+    background: #007bff; 
+}
+
+.habilidad-bar progress::-webkit-progress-value {
+    background: #007bff; 
+}
+
+/*  FOOTER (COLORES MODIFICADOS) */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #343a40; /* MODIFICADO: Gris oscuro (unificado) */
+    color: white;
+    font-size: 0.9em;
+}
+
+
+/* ESTILOS DE ENLACES DE PROYECTO */
+.proyecto-enlaces {
+    margin-top: 15px;
+}
+
+.proyecto-enlaces a {
+    text-decoration: none;
+    background-color: #007bff; 
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 0.9em;
+    transition: background-color 0.3s;
+}
+
+.proyecto-enlaces a:hover {
+    background-color: #0056b3; 
+}
+
+/* SECCIÓN DE CONTACTO (ICONOS) */
+#contacto {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f8f9fa; /* Fondo gris claro (unificado) */
+}
+
+.contacto-iconos a {
+    color: #333; /* Color oscuro para los iconos */
+    font-size: 2.5em; 
+    margin: 0 20px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contacto-iconos a:hover {
+    color: #2200ff; /* Color azul al pasar el mouse */
+}
+
+/*ESTILOS PARA INTRO DE PROYECTOS */
+.proyectos-intro {
+    font-size: 1.1em;
+    color: #6c757d; 
+    margin: 0 auto 30px auto;
+    max-width: 80%; /* Evita que sea una línea demasiado ancha en pantallas grandes */
+}
+
+/* ESTILOS PARA SECCIÓN BIENVENIDA */
+
+
+#bienvenida {
+    overflow: auto; 
+    padding: 20px;
+    text-align: center; 
+}
+
+/* Aumenta el tamaño del texto y lo centra */
+#bienvenida p {
+    font-size: 1.15em;
+    line-height: 1.6;
+    text-align: left; 
+    max-width: 800px; 
+    margin-right: auto;  
+}
+
+/* Estilo para el contenedor del logo (centrado) */
+.info-universidad {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 40px auto 25px auto; /* Centra el bloque */
+    max-width: 800px; /* Mismo ancho que el texto */
+    border-left: 5px solid black;
+}
+
+/* Tamaño del logo de la universidad */
+.info-universidad img {
+    width: 60px;
+    height: auto;
+}
+
+/* Ajusta el texto dentro del contenedor de la U */
+.info-universidad p {
+    font-size: 1em;
+    font-weight: 500;
+    margin-bottom: 0;
+    color: #343a40;
+}
+
+/* Estilos para la nueva lista de posgrados */
+#bienvenida h3 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #007bff;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    max-width: 800px;
+    margin-left: auto;   
+    margin-right: auto; 
+}
+
+#bienvenida ul {
+    list-style-type: disc;
+    margin-bottom: 20px;
+    /* Centra el bloque de la lista, pero alinea el texto a la izquierda */
+    display: inline-block;
+    text-align: left;
+}
+
+#bienvenida ul li {
+    font-size: 1.05em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+/*FORMULARIO DE CONTACTO */
+
+
+#contacto p {
+    display: none;
+}
+
+
+#contacto h3 {
+    font-size: 1.4em;
+    color: #333;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+/* Contenedor del formulario */
+#contacto form {
+    max-width: 600px; 
+    margin: 0 auto;
+    text-align: left; 
+}
+
+.form-grupo {
+    margin-bottom: 20px; /* Espacio entre cada campo */
+}
+
+.form-grupo label {
+    display: block; /* Pone la etiqueta en su propia línea */
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Estilo para los campos de texto y teléfono */
+.form-grupo input[type="text"],
+.form-grupo input[type="tel"],
+.form-grupo textarea {
+    width: 100%; /* Ocupan todo el ancho del formulario */
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: "Rubik", sans-serif; /* Hereda la fuente */
+}
+
+
+.form-grupo textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+.form-grupo input[type="text"]:focus,
+.form-grupo input[type="tel"]:focus,
+.form-grupo textarea:focus {
+    outline: none;
+    border-color: #007bff; 
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+}
+
+/* Estilo del botón de enviar (similar a tus otros botones) */
+.btn-enviar {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #007bff; 
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #0056b3; }
